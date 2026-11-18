@@ -4,7 +4,7 @@
 
 **Founder & Chairman, Simba Fix Holdings · Full-stack product builder · AI systems**
 
-Nairobi, Kenya · [simbafix.com](https://www.simbafix.com) · [Personal site](https://immanuel-simba-website.vercel.app)
+Nairobi, Kenya · [simbafix.com](https://www.simbafix.com) · [immanuelsimba.com](https://www.immanuelsimba.com)
 
 </div>
 
@@ -37,12 +37,12 @@ Most of this code is private because it runs real businesses. I am happy to walk
 
 ## Tech I use
 
-**Languages:** TypeScript · JavaScript · Python · C · SQL · Shell
-**Frontend:** React · Next.js · React Native (Expo) · Tailwind CSS · Vite
-**Backend & data:** Node.js · Prisma · PostgreSQL (Neon) · REST & webhooks
-**AI:** Claude API (agents, tool use, structured output, voice) · prompt and workflow design
-**Integrations:** HubSpot · Gmail / Google Calendar · Resend email · SMS · bank payment APIs (STK push, IPN)
-**Shipping:** Vercel · GitHub · CI · Docker basics
+- **Languages:** TypeScript · JavaScript · Python · C · SQL · Shell
+- **Frontend:** React · Next.js · React Native (Expo) · Tailwind CSS · Vite
+- **Backend & data:** Node.js · Prisma · PostgreSQL (Neon) · REST & webhooks
+- **AI:** Claude API (agents, tool use, structured output, voice) · prompt and workflow design
+- **Integrations:** HubSpot · Gmail / Google Calendar · Resend email · SMS · bank payment APIs (STK push, IPN)
+- **Shipping:** Vercel · GitHub · CI · Docker basics
 
 ---
 
